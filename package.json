@@ -3,11 +3,14 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "python3 -m http.server 3000 --bind 127.0.0.1",
+    "start": "python3 -m http.server 3000 --bind 0.0.0.0",
     "test": "node tests/core.test.js",
-    "test:browser": "node tests/browser.cjs"
+    "test:browser": "node tests/browser.cjs",
+    "format": "prettier --write \"*.js\" \"tests/*js\" index.html style.css package.json",
+    "test:geometry": "node tests/geometry.cjs"
   },
   "devDependencies": {
-    "playwright": "1.62.1"
+    "playwright": "1.62.1",
+    "prettier": "3.6.2"
   }
 }
